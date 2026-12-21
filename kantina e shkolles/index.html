@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kantina e Shkollës - Menuja dhe Porositë">
+    <meta name="author" content="Projekti i Kantinës Shkollore">
+    <title>Kantina e Shkollës | Menuja dhe Porositë</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🍔</span>
+                <h2>Kantina <span>Shkollore</span></h2>
+            </div>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#ballina">Ballina</a></li>
+                    <li><a href="#rreth-nesh">Rreth Nesh</a></li>
+                    <li><a href="#menuja">Menuja</a></li>
+                    <li><a href="#porosia">Porosia</a></li>
+                    <li><a href="#kontakt">Kontakti</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cart">
+                <a href="#porosia" class="cart-button">
+                    🛒 Shporta
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- BALLINA -->
+    <section class="hero" id="ballina">
+        <div class="hero-content">
+            <span class="hero-subtitle">
+                MIRË SE VINI NË KANTINËN TONË
+            </span>
+
+            <h1>
+                Ushqim i Freskët
+                <br>
+                dhe Shije e Përsosur!
+            </h1>
+
+            <p>
+                Mirë se vini në kantinën e shkollës sonë.
+                Këtu mund të gjeni ushqime të freskëta,
+                pije dhe produkte të ndryshme me çmime
+                të volitshme për të gjithë nxënësit.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menuja" class="btn btn-primary">
+                    Shiko Menynë
+                </a>
+
+                <a href="#rreth-nesh" class="btn btn-secondary">
+                    Mëso më shumë
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="hero-food">🥪</div>
+            <div class="hero-decoration">🍎 🥤 🍕</div>
+        </div>
+    </section>
+
+    <!-- KARAKTERISTIKAT -->
+    <section class="features">
+        <div class="feature-box">
+            <div class="feature-icon">🥗</div>
+            <h3>Ushqim i Freskët</h3>
+            <p>Produkte të freskëta dhe cilësore çdo ditë.</p>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-icon">💰</div>
+            <h3>Çmime të Volitshme</h3>
+            <p>Çmime të përshtatshme për nxënësit.</p>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-icon">⚡</div>
+            <h3>Porosi të Shpejta</h3>
+            <p>Porosit ushqimin tënd në mënyrë të thjeshtë.</p>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-icon">❤️</div>
+            <h3>Cilësi dhe Kujdes</h3>
+            <p>Kujdesemi për ushqimin dhe kënaqësinë tuaj.</p>
+        </div>
+    </section>
+
+    <!-- RRETH NESH -->
+    <section class="about" id="rreth-nesh">
+        <div class="about-image">
+            <div class="about-emoji">🏫</div>
+        </div>
+
+        <div class="about-content">
+            <span class="section-subtitle">RRETH KANTINËS SONË</span>
+
+            <h2>Kantina Jonë, Kujdesi Ynë!</h2>
+
+            <p>
+                Kantina e shkollës është një hapësirë ku
+                nxënësit mund të blejnë ushqime dhe pije
+                gjatë pushimeve shkollore.
+            </p>
+
+            <p>
+                Qëllimi ynë është të ofrojmë produkte
+                cilësore, shërbim të shpejtë dhe çmime
+                të arsyeshme.
+            </p>
+
+            <ul class="about-list">
+                <li>✔ Produkte të freskëta</li>
+                <li>✔ Menu e larmishme</li>
+                <li>✔ Shërbim i shpejtë</li>
+                <li>✔ Çmime ekonomike</li>
+            </ul>
+
+            <a href="#menuja" class="btn btn-primary">
+                Shiko Produktet
+            </a>
+        </div>
+    </section>
+
+    <!-- MENUJA -->
+    <section class="menu-section" id="menuja">
+        <div class="section-heading">
+            <span class="section-subtitle">PRODUKTET TONA</span>
+            <h2>Menuja e Kantinës</h2>
+            <p>
+                Zgjedh ushqimin ose pijen tënde të preferuar
+                nga menuja jonë.
+            </p>
+        </div>
+
+        <!-- KATEGORITË -->
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">
+                Të gjitha
+            </button>
+
+            <button class="category-btn" data-category="ushqime">
+                🥪 Ushqime
+            </button>
+
+            <button class="category-btn" data-category="pije">
+                🥤 Pije
+            </button>
+
+            <button class="category-btn" data-category="peme">
+                🍎 Pemë
+            </button>
+
+            <button class="category-btn" data-category="embelsira">
+                🍰 Ëmbëlsira
+            </button>
+        </div>
+
+        <!-- KËRKIMI -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchProduct"
+                placeholder="Kërko produktin..."
+            >
+
+            <button type="button" id="searchButton">
+                🔍 Kërko
+            </button>
+        </div>
+
+        <!-- PRODUKTET -->
+        <div class="products" id="products">
+            <!-- Produktet shfaqen nga JavaScript -->
+        </div>
+
+        <div class="menu-message">
+            <p>
+                Zgjedh produktet që dëshiron dhe shtoji në shportë.
+            </p>
+        </div>
+    </section>
+
+    <!-- POROSIA -->
+    <section class="order-section" id="porosia">
+        <div class="section-heading">
+            <span class="section-subtitle">POROSIA JUAJ</span>
+            <h2>Shporta e Produkteve</h2>
+            <p>
+                Kontrollo produktet që ke zgjedhur para
+                se të konfirmosh porosinë.
+            </p>
+        </div>
+
+        <div class="order-container">
+
+            <!-- SHPORTA -->
+            <div class="cart-container">
+                <h3>🛒 Produktet e Zgjedhura</h3>
+
+                <div id="cart">
+                    <p>Shporta është e zbrazët.</p>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Numri i produkteve:</span>
+                        <span id="cart-count-summary">0</span>
+                    </div>
+
+                    <div class="summary-row total-row">
+                        <strong>Totali:</strong>
+                        <strong id="total">0.00 €</strong>
+                    </div>
+                </div>
+
+                <button
+                    type="button"
+                    id="clearCart"
+                    class="btn btn-danger">
+                    Zbraz Shportën
+                </button>
+            </div>
+
+            <!-- FORMULARI -->
+            <div class="order-form-container">
+                <h3>📝 Të Dhënat e Porosisë</h3>
+
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="studentName">
+                            Emri dhe Mbiemri
+                        </label>
+
+                        <input
+                            type="text"
+                            id="studentName"
+                            name="studentName"
+                            placeholder="Shkruaj emrin..."
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="className">Klasa</label>
+
+                        <select id="className" name="className" required>
+                            <option value="">Zgjedh klasën</option>
+                            <option value="10">Klasa X</option>
+                            <option value="11">Klasa XI</option>
+                            <option value="12">Klasa XII</option>
+                            <option value="13">Klasa XIII</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentSection">Paralelja</label>
+
+                        <input
+                            type="text"
+                            id="studentSection"
+                            name="studentSection"
+                            placeholder="P.sh. 10/1"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orderNote">
+                            Shënim për porosinë
+                        </label>
+
+                        <textarea
+                            id="orderNote"
+                            name="orderNote"
+                            rows="4"
+                            placeholder="Shkruaj ndonjë shënim..."
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentMethod">
+                            Mënyra e pagesës
+                        </label>
+
+                        <select
+                            id="paymentMethod"
+                            name="paymentMethod"
+                            required>
+
+                            <option value="">Zgjedh pagesën</option>
+                            <option value="cash">Para në dorë</option>
+                        </select>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary order-submit">
+                        Konfirmo Porosinë
+                    </button>
+
+                    <p id="message" class="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTORIKU -->
+    <section class="history-section" id="historiku">
+        <div class="section-heading">
+            <span class="section-subtitle">POROSITË E MIA</span>
+            <h2>Historiku i Porosive</h2>
+            <p>
+                Shiko porositë e regjistruara në këtë pajisje.
+            </p>
+        </div>
+
+        <div class="history-container">
+            <div id="orderHistory">
+                <p>Ende nuk ka porosi të regjistruara.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORARI -->
+    <section class="schedule-section">
+        <div class="section-heading">
+            <span class="section-subtitle">ORARI I PUNËS</span>
+            <h2>Kur Mund të Na Vizitoni?</h2>
+        </div>
+
+        <div class="schedule-container">
+            <div class="schedule-box">
+                <span>📅</span>
+                <h3>E Hënë - E Premte</h3>
+                <p>08:00 - 16:00</p>
+            </div>
+
+            <div class="schedule-box">
+                <span>🏫</span>
+                <h3>E Shtunë</h3>
+                <p>Mbyllur</p>
+            </div>
+
+            <div class="schedule-box">
+                <span>🌞</span>
+                <h3>E Diel</h3>
+                <p>Mbyllur</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKTI -->
+    <section class="contact-section" id="kontakt">
+        <div class="section-heading">
+            <span class="section-subtitle">NA KONTAKTONI</span>
+            <h2>Kontakti i Kantinës</h2>
+            <p>
+                Për pyetje dhe informacione mund të na kontaktoni.
+            </p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-box">
+                <div class="contact-icon">📍</div>
+                <h3>Adresa</h3>
+                <p>Shkolla jonë</p>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-icon">📞</div>
+                <h3>Telefoni</h3>
+                <p>+383 XX XXX XXX</p>
+            </div>
+
+            <div class="contact-box">
+                <div class="contact-icon">✉️</div>
+                <h3>Email</h3>
+                <p>kantina@example.com</p>
+            </div>
+        </div>
+
+        <!-- FORMULARI I KONTAKTIT -->
+        <div class="contact-form-container">
+            <h3>Na dërgo një mesazh</h3>
+
+            <form id="contactForm">
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Emri juaj"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Email adresa"
+                    required
+                >
+
+                <textarea
+                    id="contactMessage"
+                    placeholder="Mesazhi juaj..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Dërgo Mesazhin
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>🍔 Kantina Shkollore</h2>
+                <p>
+                    Ushqim i freskët dhe shërbim cilësor
+                    për nxënësit e shkollës.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Linket</h3>
+
+                <ul>
+                    <li><a href="#ballina">Ballina</a></li>
+                    <li><a href="#rreth-nesh">Rreth Nesh</a></li>
+                    <li><a href="#menuja">Menuja</a></li>
+                    <li><a href="#porosia">Porosia</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Shërbimet</h3>
+
+                <ul>
+                    <li>Ushqime të freskëta</li>
+                    <li>Pije</li>
+                    <li>Porosi online</li>
+                    <li>Shërbim i shpejtë</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Na ndiqni</h3>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Kantina e Shkollës.
+                Të gjitha të drejtat e rezervuara.
+            </p>
+
+            <p>
+                Projekt shkollor - Menuja dhe Porositë
+            </p>
+        </div>
+    </footer>
+
+    <!-- KTHIMI NË BALLINË -->
+    <a
+        href="#ballina"
+        class="back-to-top"
+        title="Kthehu në fillim">
+        ↑
+    </a>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
